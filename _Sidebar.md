@@ -1,1 +1,4 @@
-[Language Features](doc/lang/1-contents.md)
+# Contents
+
+## Language Features
+---
